@@ -51,5 +51,6 @@ plt.show()
 ## Output:
 <img width="1778" height="657" alt="image" src="https://github.com/user-attachments/assets/1fa1bd05-d91d-4ccf-9de5-8e19f2d90507" />
 <img width="1822" height="705" alt="image" src="https://github.com/user-attachments/assets/720844ec-698b-4a24-b53f-b84d0882fae9" />
-## Result:
+
+##  Result:
 Thus the program to implement the K Means Clustering for Customer Segmentation is written and verified using python programming.
